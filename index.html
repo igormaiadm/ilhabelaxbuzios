@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilhabela SP vs. Búzios RJ — Carnaval 2027 | Comparativo 3 Casais</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0F172A',
+                        sand: '#FDFCFB',
+                        ilha: '#0D9488',
+                        ilhaLight: '#F0FDFA',
+                        buzios: '#D97706',
+                        buziosLight: '#FFFBEB'
+                    },
+                    fontFamily: {
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FDFCFB;
+            color: #0F172A;
+        }
+        .glass-header {
+            background: rgba(253, 252, 251, 0.9);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .card-hover {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 28px -8px rgba(15, 23, 42, 0.08);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-navy selection:text-white">
+
+    <!-- Navbar Fixa -->
+    <nav class="sticky top-0 z-40 glass-header border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-navy text-white flex items-center justify-center font-display font-extrabold text-sm shadow-sm">
+                    3C
+                </div>
+                <div>
+                    <span class="font-display font-bold text-sm sm:text-base text-navy block leading-none">Ilhabela vs. Búzios</span>
+                    <span class="text-[11px] text-slate-500 font-medium">Carnaval 05–09 Fev • 3 Casais (6 pax)</span>
+                </div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-5 text-xs font-semibold uppercase tracking-wider text-slate-600">
+                <a href="#veredito" class="hover:text-navy transition-colors">Veredito GRU</a>
+                <a href="#galeria" class="hover:text-navy transition-colors">Galeria (16)</a>
+                <a href="#logistica" class="hover:text-navy transition-colors">Logística GRU</a>
+                <a href="#roteiro" class="hover:text-navy transition-colors">Roteiro 4D</a>
+                <a href="#custos" class="hover:text-navy transition-colors">Custos</a>
+                <a href="#checklist" class="hover:text-navy transition-colors">Checklist</a>
+            </div>
+
+            <button onclick="copyWhatsAppSummary()" class="inline-flex items-center gap-1.5 bg-navy hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-full transition-all active:scale-95 shadow-sm">
+                <i data-lucide="share-2" class="w-3.5 h-3.5 text-emerald-400"></i>
+                <span>Enviar no Grupo</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Toast de Notificação -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-navy text-white text-xs font-semibold px-4 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-2.5">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+        <span>Resumo copiado! Cole direto no WhatsApp dos 3 casais.</span>
+    </div>
+
+    <!-- 1. HERO & VEREDITO RÁPIDO + SIMULADOR DE PRIORIDADE -->
+    <header id="veredito" class="pt-10 pb-14 sm:pt-14 sm:pb-16 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-4xl mb-8">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-900 mb-4">
+                <i data-lucide="plane-landing" class="w-3.5 h-3.5 text-emerald-600"></i>
+                <span>Voos Já Emitidos para Guarulhos (GRU) • 05/02 (Sex) a 09/02 (Ter) • 3 Casais (6 pax)</span>
+            </div>
+            <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-navy leading-[1.12] mb-3">
+                Ilhabela SP vs. Búzios RJ: Saindo de Guarulhos (GRU)
+            </h1>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Com as passagens já compradas para <strong>GRU</strong>, a logística muda o jogo: Ilhabela fica a ~205 km direto de carro, enquanto Búzios exige comprar 6 passagens aéreas extras de Carnaval ou encarar ~580 km de estrada pesada.
+            </p>
+        </div>
+
+        <!-- Simulador Interativo de Prioridade -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm mb-10">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-5">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">1. Simulador de Prioridade (Base GRU)</span>
+                    <h2 class="font-display text-lg sm:text-xl font-bold text-navy">O que pesa mais na decisão dos 3 casais?</h2>
+                </div>
+                <div class="flex flex-wrap gap-2" id="priority-buttons">
+                    <button onclick="selectPriority('logistica')" data-prio="logistica" class="prio-btn px-4 py-2.5 rounded-xl text-xs font-bold bg-navy text-white transition-all">
+                        Logística a partir de GRU
+                    </button>
+                    <button onclick="selectPriority('agito')" data-prio="agito" class="prio-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Agito & Beach Clubs
+                    </button>
+                    <button onclick="selectPriority('natureza')" data-prio="natureza" class="prio-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Natureza & Trilhas
+                    </button>
+                    <button onclick="selectPriority('custo')" data-prio="custo" class="prio-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Custo-Benefício Real
+                    </button>
+                </div>
+            </div>
+
+            <!-- Caixa de Veredito Automático -->
+            <div id="priority-result" class="rounded-2xl p-4 sm:p-5 bg-ilhaLight border border-ilha/25 flex flex-col sm:flex-row items-start sm:items-center gap-3.5 transition-all">
+                <div id="prio-badge" class="px-3.5 py-1.5 rounded-xl bg-ilha text-white font-display font-extrabold text-xs tracking-wide shrink-0 shadow-sm">
+                    VENCEDOR: ILHABELA (SP)
+                </div>
+                <p id="prio-text" class="text-sm text-slate-800 leading-relaxed font-medium">
+                    Como vocês já pousam em GRU, basta retirar 2 carros no terminal e rodar ~205 km pela Ayrton Senna + Tamoios. Vocês ganham quase 1 dia inteiro de praia frente a Búzios e evitam comprar 6 voos extras de Carnaval.
+                </p>
+            </div>
+        </div>
+
+        <!-- GALERIA VISUAL RICA (16 FOTOS CURADAS + FILTROS + LIGHTBOX) -->
+        <div id="galeria" class="scroll-mt-20 mb-14">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">2. Galeria Visual Comparativa</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Clima, Praias & Carnaval na Prática</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1">Clique em qualquer imagem para ampliar e ver a dica rápida para os 3 casais</p>
+                </div>
+
+                <!-- Filtros da Galeria -->
+                <div class="flex flex-wrap gap-2" id="gallery-filters">
+                    <button onclick="filterGallery('all')" data-filter="all" class="gal-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy text-white transition-all shadow-sm">
+                        Todas as Fotos (16)
+                    </button>
+                    <button onclick="filterGallery('natureza')" data-filter="natureza" class="gal-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-all">
+                        Praias & Natureza
+                    </button>
+                    <button onclick="filterGallery('carnaval')" data-filter="carnaval" class="gal-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-all">
+                        Carnaval & Beach Clubs
+                    </button>
+                    <button onclick="filterGallery('vila')" data-filter="vila" class="gal-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-all">
+                        Vila & Gastronomia
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Duplo Comparativo (Ilhabela à Esquerda | Búzios à Direita) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Coluna Ilhabela -->
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-ilha"></span>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-navy">Ilhabela, SP</h3>
+                        </div>
+                        <span id="count-ilha" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-ilhaLight text-ilha">8 cenários</span>
+                    </div>
+                    <div id="gallery-ilha" class="grid grid-cols-2 gap-3">
+                        <!-- Injetado via JS -->
+                    </div>
+                </div>
+
+                <!-- Coluna Búzios -->
+                <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-buzios"></span>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-navy">Armação dos Búzios, RJ</h3>
+                        </div>
+                        <span id="count-buzios" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-buziosLight text-buzios">8 cenários</span>
+                    </div>
+                    <div id="gallery-buzios" class="grid grid-cols-2 gap-3">
+                        <!-- Injetado via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMPARATIVO LADO A LADO (CARDS VISUAIS + TABELA DIRETA) -->
+        <div id="comparativo" class="scroll-mt-20">
+            <div class="mb-6">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">3. Comparativo Lado a Lado</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Perfil dos Destinos no Carnaval</h2>
+            </div>
+
+            <!-- Cards Lado a Lado com Fotos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <!-- Card Ilhabela -->
+                <div id="card-tldr-ilha" class="bg-white rounded-3xl overflow-hidden border-2 border-slate-200 shadow-sm card-hover">
+                    <div class="relative h-52 bg-slate-800">
+                        <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=900&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/900x400/0D9488/FFFFFF?text=Ilhabela+SP+-+Mata+Atlantica+e+Mar';"
+                             alt="Praia e Mata Atlântica em Ilhabela SP" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-ilha text-white text-[11px] font-bold uppercase tracking-wider shadow">
+                            Litoral Norte • SP
+                        </span>
+                        <div class="absolute bottom-3.5 left-4 right-4 text-white">
+                            <h3 class="font-display text-2xl font-extrabold">Ilhabela, SP</h3>
+                            <p class="text-xs text-slate-200">Ecoturismo, 4x4, cachoeiras e charme na Vila</p>
+                        </div>
+                    </div>
+
+                    <div class="p-5 space-y-3 text-sm">
+                        <div class="flex items-start gap-2.5">
+                            <span class="px-2 py-0.5 rounded-md bg-ilhaLight text-ilha font-bold text-xs shrink-0 mt-0.5">Praias</span>
+                            <p class="text-slate-700">Selvagens (Castelhanos via 4x4) + águas calmas para snorkel (Julião, Ilha das Cabras).</p>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 font-bold text-xs shrink-0 mt-0.5">Noite</span>
+                            <p class="text-slate-700">Jantares na Vila, bares com música ao vivo e marchinhas leves sem multidões.</p>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <span class="px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 font-bold text-xs shrink-0 mt-0.5">Riscos</span>
+                            <p class="text-slate-700">Fila da balsa (+3h sem agendar), pancadas de chuva à tarde e borrachudos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Búzios -->
+                <div id="card-tldr-buzios" class="bg-white rounded-3xl overflow-hidden border-2 border-slate-200 shadow-sm card-hover">
+                    <div class="relative h-52 bg-slate-800">
+                        <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=900&q=80" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/900x400/D97706/FFFFFF?text=Armacao+dos+Buzios+RJ';"
+                             alt="Enseada de águas cristalinas em Búzios RJ" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-navy/85 via-navy/25 to-transparent"></div>
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-buzios text-white text-[11px] font-bold uppercase tracking-wider shadow">
+                            Região dos Lagos • RJ
+                        </span>
+                        <div class="absolute bottom-3.5 left-4 right-4 text-white">
+                            <h3 class="font-display text-2xl font-extrabold">Búzios, RJ</h3>
+                            <p class="text-xs text-slate-200">Lancha privativa, beach clubs e Rua das Pedras</p>
+                        </div>
+                    </div>
+
+                    <div class="p-5 space-y-3 text-sm">
+                        <div class="flex items-start gap-2.5">
+                            <span class="px-2 py-0.5 rounded-md bg-buziosLight text-buzios font-bold text-xs shrink-0 mt-0.5">Praias</span>
+                            <p class="text-slate-700">20+ enseadas azul-turquesa (Azeda, Ferradurinha) + passeio de lancha para 6 pax.</p>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 font-bold text-xs shrink-0 mt-0.5">Noite</span>
+                            <p class="text-slate-700">Beach clubs animados em Geribá, festas eletrônicas e Rua das Pedras fervendo.</p>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <span class="px-2 py-0.5 rounded-md bg-rose-50 text-rose-700 font-bold text-xs shrink-0 mt-0.5">Riscos</span>
+                            <p class="text-slate-700">Aéreo caríssimo para 6 no Carnaval, engarrafamento na Via Lagos e praias cheias.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela Direta de Comparação -->
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-navy text-white text-xs uppercase tracking-wider">
+                            <th class="p-4 font-semibold w-1/4">Critério</th>
+                            <th class="p-4 font-semibold text-teal-300 w-[37.5%]">Ilhabela (SP)</th>
+                            <th class="p-4 font-semibold text-amber-300 w-[37.5%]">Búzios (RJ)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <tr>
+                            <td class="p-4 font-semibold text-navy">Tempo desde GRU</td>
+                            <td class="p-4 text-slate-700"><strong>3h30 a 4h30</strong> (205 km + balsa com Hora Marcada).</td>
+                            <td class="p-4 text-slate-700"><strong>6h a 8h30</strong> (conexão aérea GRU→RJ + Via Lagos ou 580 km de carro).</td>
+                        </tr>
+                        <tr class="bg-slate-50/70">
+                            <td class="p-4 font-semibold text-navy">Estilo de Praia</td>
+                            <td class="p-4 text-slate-700">Selvagens de Mata Atlântica (Castelhanos 4x4) e águas calmas com tartarugas.</td>
+                            <td class="p-4 text-slate-700">20+ enseadas azul-turquesa protegidas do vento + passeio de lancha privativa.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold text-navy">Vida Noturna & Carnaval</td>
+                            <td class="p-4 text-slate-700">Jantares na Vila, bares com música ao vivo e marchinhas tranquilas.</td>
+                            <td class="p-4 text-slate-700">Beach clubs em Geribá, festas open bar e agitada Rua das Pedras.</td>
+                        </tr>
+                        <tr class="bg-slate-50/70">
+                            <td class="p-4 font-semibold text-navy">Hospedagem (3 Casais)</td>
+                            <td class="p-4 text-slate-700">Casas amplas com piscina e vista mar no Sul/Perequê com ótimo rateio.</td>
+                            <td class="p-4 text-slate-700">Villas em Ferradura/Geribá com tarifa de pico (~25% mais caras no Carnaval).</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold text-navy">Riscos Operacionais</td>
+                            <td class="p-4 text-slate-700">Fila da balsa (+3h sem Hora Marcada), chuva de fim de tarde e borrachudos.</td>
+                            <td class="p-4 text-slate-700">Atraso em voo de conexão, engarrafamento na Via Lagos e custo aéreo extra.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </header>
+
+    <!-- LOGÍSTICA A PARTIR DE GUARULHOS (GRU) -->
+    <section id="logistica" class="py-14 bg-white border-y border-slate-200/80 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="mb-8">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">4. Deslocamento Real • Base Aeroporto GRU</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Logística saindo de Guarulhos (05/02 a 09/02)</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Logística Ilhabela -->
+                <div class="rounded-3xl p-6 bg-sand border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-display font-bold text-lg text-ilha flex items-center gap-2">
+                                <i data-lucide="car" class="w-5 h-5"></i> Ilhabela: Direto de GRU
+                            </span>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-ilhaLight text-ilha">~205 km • ~4h total</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-5">
+                            <li class="flex items-start gap-2">
+                                <span class="font-bold text-navy">• Rota Direta:</span>
+                                <span>Saída de GRU pela Rod. Ayrton Senna / Carvalho Pinto + Rod. dos Tamoios (duplicada) até Caraguatatuba + trecho litorâneo até São Sebastião.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="font-bold text-navy">• Frota Obrigatória:</span>
+                                <span>Alugar <strong>2 carros</strong> (ex: 2 SUVs compactos ou 2 sedans) em GRU para acomodar <strong>6 adultos + 6 malas</strong> com conforto e potência na serra.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="font-bold text-navy">• Custo GRU → Ilha:</span>
+                                <span>~R$ 950 por casal (aluguel dos 2 carros por 4 dias + combustível + pedágios + balsa).</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-rose-50 p-4 rounded-2xl border border-rose-200/80 flex items-start gap-3">
+                        <i data-lucide="alert-triangle" class="w-5 h-5 text-rose-600 shrink-0 mt-0.5"></i>
+                        <div class="text-xs text-rose-950 leading-relaxed">
+                            <strong>Regra de Ouro (Balsa):</strong> Na sexta 05/02, a fila comum passa de <strong>3 horas</strong>. Agendem a <em>Hora Marcada</em> (para os 2 carros no mesmo horário) assim que abrirem as vagas de fevereiro, calculando 3h15 após o pouso em GRU.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logística Búzios -->
+                <div class="rounded-3xl p-6 bg-sand border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="font-display font-bold text-lg text-buzios flex items-center gap-2">
+                                <i data-lucide="plane" class="w-5 h-5"></i> Búzios: 2º Trecho desde GRU
+                            </span>
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-buziosLight text-buzios">6h a 9h de deslocamento</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-5">
+                            <li class="flex items-start gap-2">
+                                <span class="font-bold text-navy">• Opção A (Aéreo Extra + Carro):</span>
+                                <span>Comprar 6 passagens GRU → Rio (GIG/SDU) ou voo sazonal Cabo Frio (CFB) + van/2 carros pela Via Lagos (~175 km do RJ). Tempo total: <strong>6h a 7h30</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="font-bold text-navy">• Opção B (Estrada Direta de GRU):</span>
+                                <span>~580 km via Dutra + Ponte Rio-Niterói + Via Lagos. Leva <strong>8h30 a 10h</strong> no Carnaval, consumindo 2 dias úteis da viagem.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="font-bold text-navy">• Custo GRU → Búzios:</span>
+                                <span>~R$ 3.400 por casal (6 passagens aéreas extras de Carnaval + transfer/carros RJ).</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200/80 flex items-start gap-3">
+                        <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
+                        <div class="text-xs text-amber-950 leading-relaxed">
+                            <strong>Risco de Conexão & Volta (09/02):</strong> Qualquer atraso no voo de chegada em GRU faz perder a conexão para o Rio. Na terça 09/02, sair de Búzios exige margem gigante para não perder o voo de volta em GRU.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ROTEIRO COMPARATIVO DIA A DIA (05 A 09/02 - BASE GRU) -->
+    <section id="roteiro" class="py-14 max-w-6xl mx-auto px-4 sm:px-6 scroll-mt-16">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">5. Cronograma Realista • 4 Noites</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Roteiro Dia a Dia (Sincronizado com GRU)</h2>
+            </div>
+
+            <div class="inline-flex p-1.5 bg-slate-200/80 rounded-xl self-start">
+                <button onclick="switchDayTab('ilha')" id="day-tab-ilha" class="px-4 py-2 rounded-lg text-xs font-bold bg-ilha text-white transition-all shadow-sm">
+                    Roteiro Ilhabela (SP)
+                </button>
+                <button onclick="switchDayTab('buzios')" id="day-tab-buzios" class="px-4 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:text-navy transition-all">
+                    Roteiro Búzios (RJ)
+                </button>
+            </div>
+        </div>
+
+        <!-- Timeline Ilhabela -->
+        <div id="timeline-ilha" class="grid grid-cols-1 md:grid-cols-5 gap-4">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-ilha block mb-1">Sex • 05/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Pouso GRU & Chegada</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Retirada dos 2 carros em GRU → Descida Tamoios (205 km) → Balsa Hora Marcada → Check-in na casa e jantar de abertura na Vila.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-ilha block mb-1">Sáb • 06/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Expedição Castelhanos</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Jipe 4x4 ou flexboat privativo para os 3 casais até a Baía de Castelhanos + Mirante do Coração. Noite: Bares e marchinhas na Vila.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-ilha block mb-1">Dom • 07/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Praias do Sul & Cachoeira</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Manhã de snorkel na Ilha das Cabras e Praia do Julião → Tarde na Cachoeira da Toca (tobogãs + alambique) → Sunset no Curral.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-ilha block mb-1">Seg • 08/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Barco Norte ou Veleiro</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Passeio de lancha/veleiro privativo para Jabaquara, Praia da Fome e Saco do Eustáquio (almoço caiçara). Churrasco na casa à noite.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-ilha block mb-1">Ter • 09/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Retorno Tranquilo GRU</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Café na Vila → Balsa agendada pela manhã → Subida da Tamoios (~3h15) → Devolução dos carros em GRU com folga para o voo.</p>
+            </div>
+        </div>
+
+        <!-- Timeline Búzios -->
+        <div id="timeline-buzios" class="hidden grid grid-cols-1 md:grid-cols-5 gap-4">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-buzios block mb-1">Sex • 05/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Conexão GRU → RJ → Búzios</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Desembarque em GRU → Voo extra para RJ/CFB → 2h30 a 4h na Via Lagos → Chegada à noite e passeio na Rua das Pedras.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-buzios block mb-1">Sáb • 06/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Lancha Privativa (6 pax)</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Aluguel de lancha exclusiva passando por Ilha Feia, Tartaruga, Azeda e João Fernandes (foge das praias lotadas). Noite: Festa/Club.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-buzios block mb-1">Dom • 07/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Geribá & Fishbone Sunset</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Dia inteiro na Praia de Geribá com clima máximo de Carnaval, música ao vivo e sunset party no Fishbone. Jantar na Orla Bardot.</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-buzios block mb-1">Seg • 08/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Ferradurinha & Porto da Barra</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Manhã nas piscinas naturais da Ferradurinha + Mirante do Forno → Fim de tarde gastronômico no deck do Porto da Barra (Manguinhos).</p>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-[11px] font-bold uppercase text-buzios block mb-1">Ter • 09/02</span>
+                <h3 class="font-display font-bold text-base text-navy mb-2">Saída Cedo → RJ → GRU</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">Check-out cedo para evitar trânsito na Via Lagos → Aeroporto RJ → Voo de conexão para GRU com margem de segurança para embarque.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOSPEDAGEM E CALCULADORA DE CUSTOS POR CASAL -->
+    <section id="custos" class="py-14 bg-white border-y border-slate-200/80 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="mb-8">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">6. Orçamento Real (Base GRU) • 4 Diárias</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Hospedagem & Calculadora por Casal</h2>
+            </div>
+
+            <!-- Dica de Hospedagem 3 Casais -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <div class="p-5 rounded-2xl bg-sand border border-slate-200 flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                        <i data-lucide="home" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <h3 class="font-display font-bold text-sm sm:text-base text-navy">Casa / Villa com 3 Suítes</h3>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Melhor Rateio</span>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                            Dividir uma casa com piscina e área gourmet entre 3 casais economiza <strong>30% a 40%</strong> frente a 3 quartos em pousada boutique no Carnaval.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-sand border border-slate-200 flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-slate-200 text-navy flex items-center justify-center shrink-0">
+                        <i data-lucide="hotel" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-sm sm:text-base text-navy">3 Quartos em Pousada</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                            Inclui café da manhã e serviço diário, mas exige pacote fechado de Carnaval com tarifa máxima (especialmente em Búzios).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Painel Calculadora Interativa -->
+            <div class="bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-xl">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-6 border-b border-slate-800">
+                    <div>
+                        <h3 class="font-display text-xl font-bold">Simulador de Investimento por Casal (Saindo de GRU)</h3>
+                        <p class="text-xs text-slate-400 mt-0.5">Inclui o deslocamento extra a partir de Guarulhos (2 carros vs. 6 voos extras + transfer)</p>
+                    </div>
+
+                    <!-- Botões Conforto vs Alto Padrão -->
+                    <div class="inline-flex p-1.5 bg-slate-800 rounded-xl self-start">
+                        <button onclick="setBudgetTier('conforto')" id="tier-conforto" class="px-4 py-2 rounded-lg text-xs font-bold bg-white text-navy transition-all shadow-sm">
+                            Padrão Conforto
+                        </button>
+                        <button onclick="setBudgetTier('alto')" id="tier-alto" class="px-4 py-2 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition-all">
+                            Alto Padrão
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Controles Individuais -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                    <div class="bg-slate-800/75 p-4 rounded-2xl border border-slate-700/70">
+                        <label class="text-xs font-medium text-slate-300 block mb-2">Casa 3 Suítes (1/3 por casal)</label>
+                        <input type="range" id="slider-hosp" min="1" max="3" value="2" oninput="calculateCosts()" class="w-full accent-teal-400 cursor-pointer">
+                        <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                            <span>Boa</span><span>Ótima</span><span>Villa Luxo</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/75 p-4 rounded-2xl border border-slate-700/70">
+                        <label class="text-xs font-medium text-slate-300 block mb-2">Passeios (4x4 / Lancha 6 pax)</label>
+                        <input type="range" id="slider-tour" min="1" max="3" value="2" oninput="calculateCosts()" class="w-full accent-teal-400 cursor-pointer">
+                        <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                            <span>Essencial</span><span>1 Privativo</span><span>2+ Privativos</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/75 p-4 rounded-2xl border border-slate-700/70">
+                        <label class="text-xs font-medium text-slate-300 block mb-2">Alimentação & Beach Clubs</label>
+                        <input type="range" id="slider-food" min="1" max="3" value="2" oninput="calculateCosts()" class="w-full accent-teal-400 cursor-pointer">
+                        <div class="flex justify-between text-[10px] text-slate-400 mt-1">
+                            <span>Moderado</span><span>Gastronômico</span><span>Premium</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-950/60 p-4 rounded-2xl border border-emerald-500/30 flex flex-col justify-center">
+                        <span class="text-[11px] text-emerald-300 font-medium">Economia em Ilhabela:</span>
+                        <span id="cost-diff-badge" class="font-display text-2xl font-extrabold text-emerald-400 mt-0.5">R$ 3.150 / casal</span>
+                        <span id="cost-diff-group" class="text-[11px] text-emerald-200/80 font-medium">R$ 9.450 no total dos 3 casais</span>
+                    </div>
+                </div>
+
+                <!-- Cards de Totais Lado a Lado -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <!-- Ilhabela Total -->
+                    <div class="bg-slate-800/90 rounded-2xl p-5 border border-teal-500/40">
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="font-display font-bold text-lg text-teal-300 block">Ilhabela (SP)</span>
+                                <span id="group-total-ilha" class="text-[11px] text-slate-400">Grupo (3 casais): R$ 19.350</span>
+                            </div>
+                            <div class="text-right">
+                                <span id="total-ilha" class="font-display text-2xl sm:text-3xl font-extrabold text-white">R$ 6.450</span>
+                                <span class="text-[11px] text-teal-300 block font-medium">por casal</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2 text-xs text-slate-300 border-t border-slate-700 pt-3">
+                            <div class="flex justify-between">
+                                <span>Deslocamento GRU (2 carros rateados + comb. + balsa)</span>
+                                <strong id="ilha-transp" class="text-white">R$ 950</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Hospedagem (4 noites • 1/3 casa 3 suítes)</span>
+                                <strong id="ilha-hosp" class="text-white">R$ 2.600</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Passeio privativo (4x4 Castelhanos rateado)</span>
+                                <strong id="ilha-tour" class="text-white">R$ 600</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Alimentação, drinks & restaurantes na Vila</span>
+                                <strong id="ilha-food" class="text-white">R$ 2.300</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Búzios Total -->
+                    <div class="bg-slate-800/90 rounded-2xl p-5 border border-amber-500/40">
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <span class="font-display font-bold text-lg text-amber-300 block">Búzios (RJ)</span>
+                                <span id="group-total-buzios" class="text-[11px] text-slate-400">Grupo (3 casais): R$ 28.800</span>
+                            </div>
+                            <div class="text-right">
+                                <span id="total-buzios" class="font-display text-2xl sm:text-3xl font-extrabold text-white">R$ 9.600</span>
+                                <span class="text-[11px] text-amber-300 block font-medium">por casal</span>
+                            </div>
+                        </div>
+                        <div class="space-y-2 text-xs text-slate-300 border-t border-slate-700 pt-3">
+                            <div class="flex justify-between">
+                                <span>Deslocamento GRU (2 aéreos extra RJ + carro Via Lagos)</span>
+                                <strong id="buzios-transp" class="text-white">R$ 3.400</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Hospedagem (4 noites • 1/3 casa 3 suítes)</span>
+                                <strong id="buzios-hosp" class="text-white">R$ 2.900</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Passeio privativo (Lancha 6 pax rateada)</span>
+                                <strong id="buzios-tour" class="text-white">R$ 700</strong>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Alimentação, beach clubs & Rua das Pedras</span>
+                                <strong id="buzios-food" class="text-white">R$ 2.600</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKLIST INTERATIVO DO GRUPO -->
+    <section id="checklist" class="py-14 bg-sand scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-9 border border-slate-200 shadow-sm">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block mb-0.5">7. Próximos Passos • Operação GRU</span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy">Checklist de Decisão, Mala & Reservas</h2>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <div>
+                            <span id="chk-count" class="text-xs font-bold text-navy block">0 de 8 concluídos</span>
+                            <div class="w-36 h-2 bg-slate-200 rounded-full overflow-hidden mt-1">
+                                <div id="chk-bar" class="h-full bg-emerald-500 transition-all duration-300" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <button onclick="copyWhatsAppSummary()" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-sm transition-all active:scale-95">
+                            <i data-lucide="message-square" class="w-4 h-4"></i>
+                            <span>Copiar Resumo para WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Itens do Checklist -->
+                <div id="checklist-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <!-- Renderizado via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="py-8 text-center text-xs text-slate-400 bg-white border-t border-slate-100">
+        Comparativo Executivo Carnaval 2027 (05/02 a 09/02) • Grupo de 3 Casais saindo de Guarulhos (GRU)
+    </footer>
+
+    <!-- LIGHTBOX MODAL PARA AMPLIAR FOTOS -->
+    <div id="lightbox-modal" onclick="closeLightbox(event)" class="fixed inset-0 z-50 hidden bg-navy/90 backdrop-blur-md p-4 sm:p-6 flex items-center justify-center">
+        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-slate-200 animate-fadeIn" onclick="event.stopPropagation()">
+            <div class="relative h-64 sm:h-96 bg-slate-900">
+                <img id="lb-img" src="" alt="" class="w-full h-full object-cover">
+                <button onclick="closeLightbox()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-navy/80 hover:bg-navy text-white flex items-center justify-center transition-all">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+                <div class="absolute bottom-4 left-4 flex items-center gap-2">
+                    <span id="lb-dest" class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-ilha">Ilhabela</span>
+                    <span id="lb-cat" class="px-3 py-1 rounded-full text-xs font-semibold text-white bg-navy/80 backdrop-blur-sm">Praias & Natureza</span>
+                </div>
+            </div>
+            <div class="p-6">
+                <h3 id="lb-title" class="font-display text-xl sm:text-2xl font-bold text-navy mb-2">Título do Local</h3>
+                <p id="lb-desc" class="text-sm text-slate-600 leading-relaxed mb-4">Descrição detalhada.</p>
+                <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80 flex items-start gap-2.5">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-amber-500 shrink-0 mt-0.5"></i>
+                    <p id="lb-tip" class="text-xs font-medium text-slate-700"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 0. BANCO DE 16 IMAGENS (8 ILHABELA + 8 BÚZIOS)
+        // ==========================================
+        const galleryItems = [
+            // ILHABELA (8 fotos)
+            {
+                id: 'il1', dest: 'ilha', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Baía de Castelhanos (Acesso 4x4)',
+                desc: 'Principal praia selvagem da face oceânica de Ilhabela, com 1,5 km de areia em formato de coração cercada pela Mata Atlântica.',
+                tip: 'Dica 3 Casais: Contratem um jipe 4x4 privativo para 6 pessoas ou flexboat saindo do lado oeste para evitar horários rígidos.',
+                img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Praia+de+Castelhanos'
+            },
+            {
+                id: 'il2', dest: 'ilha', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Cachoeira da Toca & Tobogãs Naturais',
+                desc: 'Quedas d’água cristalinas dentro de uma antiga fazenda colonial com poços refrescantes e alambique artesanal.',
+                tip: 'Dica 3 Casais: Excelente programa para o fim de tarde pós-praia; levem repelente de icaridina.',
+                img: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Cachoeira+da+Toca'
+            },
+            {
+                id: 'il3', dest: 'ilha', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Ilha das Cabras & Snorkel com Tartarugas',
+                desc: 'Santuário ecológico submarino no caminho do sul da ilha, com águas calmas e alta visibilidade.',
+                tip: 'Dica 3 Casais: Vá antes das 10h para pegar a água mais transparente e estacionar fácil.',
+                img: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Mergulho+Ilha+das+Cabras'
+            },
+            {
+                id: 'il4', dest: 'ilha', cat: 'carnaval', catLabel: 'Carnaval & Beach Clubs',
+                title: 'Vela & Veleiros no Canal de São Sebastião',
+                desc: 'Capital nacional da vela: o canal ganha dezenas de veleiros e lanchas ancorados nas enseadas protegidas durante o feriado.',
+                tip: 'Dica 3 Casais: Vale alugar um veleiro ou lancha por 1 dia para fundear no Saco do Eustáquio e Praia da Fome.',
+                img: 'https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Vela+no+Canal'
+            },
+            {
+                id: 'il5', dest: 'ilha', cat: 'vila', catLabel: 'Vila & Gastronomia',
+                title: 'Centro Histórico (A Vila) & Rua do Meio',
+                desc: 'Casarões coloniais iluminados, lojas charmosas e restaurantes de frutos do mar à beira do píer.',
+                tip: 'Dica 3 Casais: Reservem mesa para jantar às 21h no sábado de Carnaval antes de curtir as marchinhas na praça.',
+                img: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Centro+Historico+Vila'
+            },
+            {
+                id: 'il6', dest: 'ilha', cat: 'carnaval', catLabel: 'Carnaval & Beach Clubs',
+                title: 'Pôr do Sol no Píer & Beach Lounges do Sul',
+                desc: 'Clima descontraído com drinks autorais, DJs suaves e vista direta para o pôr do sol no canal.',
+                tip: 'Dica 3 Casais: Beach clubs como Sea Club ou bares na Praia do Curral garantem animação na medida certa.',
+                img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Por+do+Sol+no+Canal'
+            },
+            {
+                id: 'il7', dest: 'ilha', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Trilhas na Mata Atlântica (Bonete / 3 Tombos)',
+                desc: '85% do território é Parque Estadual preservado, oferecendo desde caminhadas leves de 10 min até travessias épicas.',
+                tip: 'Dica 3 Casais: A Cachoeira 3 Tombos exige só 10 minutos de caminhada leve e é gratuita.',
+                img: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Mata+Atlantica'
+            },
+            {
+                id: 'il8', dest: 'ilha', cat: 'vila', catLabel: 'Vila & Gastronomia',
+                title: 'Gastronomia Caiçara & Moquecas Pé na Areia',
+                desc: 'Pratos frescos com camarão, peixes locais e drinks tropicais servidos em restaurantes sobre o mar.',
+                tip: 'Dica 3 Casais: Experimentem o restaurante Cheiro Verde ou opções no Perequê e Vila.',
+                img: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/0D9488/FFFFFF?text=Ilhabela+-+Gastronomia'
+            },
+
+            // BÚZIOS (8 fotos)
+            {
+                id: 'bz1', dest: 'buzios', cat: 'vila', catLabel: 'Vila & Gastronomia',
+                title: 'Rua das Pedras & Orla Bardot',
+                desc: 'O calçadão mais famoso da Região dos Lagos, repleto de bares, creperias, boutiques e vida noturna intensa.',
+                tip: 'Dica 3 Casais: Vão de Uber/táxi à noite; estacionar perto da Rua das Pedras no Carnaval é quase impossível.',
+                img: 'https://images.unsplash.com/photo-1566737236500-c8ac43014a67?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Rua+das+Pedras'
+            },
+            {
+                id: 'bz2', dest: 'buzios', cat: 'carnaval', catLabel: 'Carnaval & Beach Clubs',
+                title: 'Praia de Geribá & Fishbone Beach Club',
+                desc: 'Ponto de encontro oficial do Carnaval buziano: extensa faixa de areia, gente jovem, música ao vivo e sunset parties.',
+                tip: 'Dica 3 Casais: Cheguem cedo no canto esquerdo de Geribá para pegar espreguiçadeiras juntas.',
+                img: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Praia+de+Geriba'
+            },
+            {
+                id: 'bz3', dest: 'buzios', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Praias da Azeda, Azedinha & João Fernandes',
+                desc: 'Enseadas protegidas do vento com mar azul-turquesa calmo e transparência digna do Caribe.',
+                tip: 'Dica 3 Casais: Acesso pela escadaria de madeira da Orla Bardot ou via táxi-marítimo saindo do cais.',
+                img: 'https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Azeda+e+Azedinha'
+            },
+            {
+                id: 'bz4', dest: 'buzios', cat: 'carnaval', catLabel: 'Carnaval & Beach Clubs',
+                title: 'Passeio de Lancha Privativa (6 Pessoas)',
+                desc: 'Roteiro marítimo passando por 12 praias e 3 ilhas (Ilha Feia, Tartaruga, Amores) com parada para mergulho e churrasco a bordo.',
+                tip: 'Dica 3 Casais: Dividindo por 3 casais, a lancha privativa sai quase o preço de escuna e foge das multidões.',
+                img: 'https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Lancha+Privativa'
+            },
+            {
+                id: 'bz5', dest: 'buzios', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Ferradurinha & Piscinas Naturais',
+                desc: 'Enseada encravada entre paredões rochosos, perfeita para stand-up paddle, caiaque e banho em águas cristalinas.',
+                tip: 'Dica 3 Casais: Vá no início da manhã para curtir a praia antes de encher.',
+                img: 'https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Ferradurinha'
+            },
+            {
+                id: 'bz6', dest: 'buzios', cat: 'carnaval', catLabel: 'Carnaval & Beach Clubs',
+                title: 'Festas de Carnaval & Sunset Parties',
+                desc: 'Programação intensa de festas open bar, DJs nacionais e internacionais em beach clubs e casas de eventos da península.',
+                tip: 'Dica 3 Casais: Comprem ingressos dos lotes antecipados ainda em dezembro/janeiro.',
+                img: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Festas+Carnaval'
+            },
+            {
+                id: 'bz7', dest: 'buzios', cat: 'natureza', catLabel: 'Praias & Natureza',
+                title: 'Mirante do Forno & Península',
+                desc: 'Vista panorâmica recortada das falésias e praias de águas frias e cristalinas do lado oceânico.',
+                tip: 'Dica 3 Casais: Ótima parada rápida de carro para fotos panorâmicas de todo o grupo.',
+                img: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Mirante+do+Forno'
+            },
+            {
+                id: 'bz8', dest: 'buzios', cat: 'vila', catLabel: 'Vila & Gastronomia',
+                title: 'Porto da Barra (Manguinhos) & Pôr do Sol',
+                desc: 'Complexo gastronômico à beira-mar com decks de madeira, restaurantes premiados e o pôr do sol mais aplaudido de Búzios.',
+                tip: 'Dica 3 Casais: Reservem deck no Anexo Praia ou Donna Jô às 17h30 para brindar o pôr do sol.',
+                img: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80',
+                fallback: 'https://placehold.co/800x600/D97706/FFFFFF?text=Buzios+-+Porto+da+Barra'
+            }
+        ];
+
+        let currentGalleryFilter = 'all';
+
+        function renderGallery(filter = 'all') {
+            currentGalleryFilter = filter;
+            const filtered = filter === 'all' ? galleryItems : galleryItems.filter(i => i.cat === filter);
+
+            const ilhaItems = filtered.filter(i => i.dest === 'ilha');
+            const buziosItems = filtered.filter(i => i.dest === 'buzios');
+
+            document.getElementById('count-ilha').textContent = `${ilhaItems.length} ${ilhaItems.length === 1 ? 'cenário' : 'cenários'}`;
+            document.getElementById('count-buzios').textContent = `${buziosItems.length} ${buziosItems.length === 1 ? 'cenário' : 'cenários'}`;
+
+            const createCard = (item) => `
+                <div onclick="openLightbox('${item.id}')" class="group relative h-36 sm:h-44 rounded-2xl overflow-hidden cursor-pointer bg-slate-800 border border-slate-200/60 shadow-sm">
+                    <img src="${item.img}" 
+                         onerror="this.onerror=null;this.src='${item.fallback}';"
+                         alt="${item.title}" 
+                         loading="lazy"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/25 to-transparent"></div>
+                    <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md text-[10px] font-bold bg-navy/70 backdrop-blur-sm text-white">
+                        ${item.catLabel}
+                    </span>
+                    <span class="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-white/90 text-navy flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow">
+                        <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                    </span>
+                    <div class="absolute bottom-2.5 left-3 right-3">
+                        <h4 class="font-display font-bold text-xs sm:text-sm text-white leading-snug line-clamp-2">${item.title}</h4>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('gallery-ilha').innerHTML = ilhaItems.map(createCard).join('');
+            document.getElementById('gallery-buzios').innerHTML = buziosItems.map(createCard).join('');
+            lucide.createIcons();
+        }
+
+        function filterGallery(filter) {
+            document.querySelectorAll('.gal-btn').forEach(btn => {
+                if (btn.dataset.filter === filter) {
+                    btn.className = 'gal-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-navy text-white transition-all shadow-sm';
+                } else {
+                    btn.className = 'gal-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition-all';
+                }
+            });
+            renderGallery(filter);
+        }
+
+        function openLightbox(id) {
+            const item = galleryItems.find(i => i.id === id);
+            if (!item) return;
+
+            const imgEl = document.getElementById('lb-img');
+            imgEl.src = item.img;
+            imgEl.onerror = function() { this.onerror = null; this.src = item.fallback; };
+
+            const destBadge = document.getElementById('lb-dest');
+            destBadge.textContent = item.dest === 'ilha' ? 'Ilhabela, SP' : 'Búzios, RJ';
+            destBadge.className = `px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-white ${item.dest === 'ilha' ? 'bg-ilha' : 'bg-buzios'}`;
+
+            document.getElementById('lb-cat').textContent = item.catLabel;
+            document.getElementById('lb-title').textContent = item.title;
+            document.getElementById('lb-desc').textContent = item.desc;
+            document.getElementById('lb-tip').textContent = item.tip;
+
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeLightbox(e) {
+            if (e && e.target !== document.getElementById('lightbox-modal')) return;
+            document.getElementById('lightbox-modal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // ==========================================
+        // 1. SIMULADOR DE PRIORIDADE (2 LINHAS)
+        // ==========================================
+        const priorityData = {
+            logistica: {
+                winner: 'ilha',
+                badge: 'VENCEDOR: ILHABELA (SP)',
+                text: 'Como vocês já pousam em GRU, basta retirar 2 carros no terminal e rodar ~205 km pela Ayrton Senna + Tamoios. Vocês ganham quase 1 dia inteiro de praia frente a Búzios e evitam comprar 6 voos extras de Carnaval.'
+            },
+            agito: {
+                winner: 'buzios',
+                badge: 'VENCEDOR: BÚZIOS (RJ)',
+                text: 'Beach clubs animados em Geribá, festas eletrônicas e a Rua das Pedras fervendo todas as noites. Vale o esforço extra de pegar conexão aérea GRU → RJ se a prioridade absoluta for agito.'
+            },
+            natureza: {
+                winner: 'ilha',
+                badge: 'VENCEDOR: ILHABELA (SP)',
+                text: '85% de Mata Atlântica preservada, cachoeiras com tobogãs naturais, mergulho com tartarugas e travessia 4x4 até a selvagem Praia de Castelhanos.'
+            },
+            custo: {
+                winner: 'ilha',
+                badge: 'VENCEDOR: ILHABELA (SP)',
+                text: 'Aproveitar os voos já comprados para GRU e ratear 2 carros + casa de 3 suítes economiza cerca de R$ 3.150 por casal (R$ 9.450 no grupo) frente a Búzios.'
+            }
+        };
+
+        function selectPriority(key) {
+            document.querySelectorAll('.prio-btn').forEach(btn => {
+                if (btn.dataset.prio === key) {
+                    btn.className = 'prio-btn px-4 py-2.5 rounded-xl text-xs font-bold bg-navy text-white transition-all shadow-sm';
+                } else {
+                    btn.className = 'prio-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all';
+                }
+            });
+
+            const data = priorityData[key];
+            const box = document.getElementById('priority-result');
+            const badge = document.getElementById('prio-badge');
+            const text = document.getElementById('prio-text');
+
+            if (data.winner === 'ilha') {
+                box.className = 'rounded-2xl p-4 sm:p-5 bg-ilhaLight border border-ilha/30 flex flex-col sm:flex-row items-start sm:items-center gap-3.5 transition-all';
+                badge.className = 'px-3.5 py-1.5 rounded-xl bg-ilha text-white font-display font-extrabold text-xs tracking-wide shrink-0 shadow-sm';
+                document.getElementById('card-tldr-ilha').classList.add('ring-2', 'ring-ilha');
+                document.getElementById('card-tldr-buzios').classList.remove('ring-2', 'ring-buzios');
+            } else {
+                box.className = 'rounded-2xl p-4 sm:p-5 bg-buziosLight border border-buzios/30 flex flex-col sm:flex-row items-start sm:items-center gap-3.5 transition-all';
+                badge.className = 'px-3.5 py-1.5 rounded-xl bg-buzios text-white font-display font-extrabold text-xs tracking-wide shrink-0 shadow-sm';
+                document.getElementById('card-tldr-buzios').classList.add('ring-2', 'ring-buzios');
+                document.getElementById('card-tldr-ilha').classList.remove('ring-2', 'ring-ilha');
+            }
+
+            badge.textContent = data.badge;
+            text.textContent = data.text;
+        }
+
+        // ==========================================
+        // 1B. ABAS DO ROTEIRO DIA A DIA
+        // ==========================================
+        function switchDayTab(dest) {
+            const btnIlha = document.getElementById('day-tab-ilha');
+            const btnBuzios = document.getElementById('day-tab-buzios');
+            const tlIlha = document.getElementById('timeline-ilha');
+            const tlBuzios = document.getElementById('timeline-buzios');
+
+            if (dest === 'ilha') {
+                btnIlha.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-ilha text-white transition-all shadow-sm';
+                btnBuzios.className = 'px-4 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:text-navy transition-all';
+                tlIlha.classList.remove('hidden');
+                tlBuzios.classList.add('hidden');
+            } else {
+                btnBuzios.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-buzios text-white transition-all shadow-sm';
+                btnIlha.className = 'px-4 py-2 rounded-lg text-xs font-semibold text-slate-700 hover:text-navy transition-all';
+                tlBuzios.classList.remove('hidden');
+                tlIlha.classList.add('hidden');
+            }
+        }
+
+        // ==========================================
+        // 2. CALCULADORA DE CUSTOS POR CASAL
+        // ==========================================
+        function setBudgetTier(tier) {
+            const btnConf = document.getElementById('tier-conforto');
+            const btnAlto = document.getElementById('tier-alto');
+
+            if (tier === 'conforto') {
+                btnConf.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-white text-navy transition-all shadow-sm';
+                btnAlto.className = 'px-4 py-2 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition-all';
+                document.getElementById('slider-hosp').value = 2;
+                document.getElementById('slider-tour').value = 2;
+                document.getElementById('slider-food').value = 2;
+            } else {
+                btnAlto.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-white text-navy transition-all shadow-sm';
+                btnConf.className = 'px-4 py-2 rounded-lg text-xs font-semibold text-slate-300 hover:text-white transition-all';
+                document.getElementById('slider-hosp').value = 3;
+                document.getElementById('slider-tour').value = 3;
+                document.getElementById('slider-food').value = 3;
+            }
+            calculateCosts();
+        }
+
+        function formatBRL(val) {
+            return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+        }
+
+        function calculateCosts() {
+            const hospLvl = parseInt(document.getElementById('slider-hosp').value);
+            const tourLvl = parseInt(document.getElementById('slider-tour').value);
+            const foodLvl = parseInt(document.getElementById('slider-food').value);
+
+            // Ilhabela (por casal - 4 noites saindo de GRU)
+            const ilhaTransp = 950;
+            const ilhaHosp = [0, 2100, 2600, 3600][hospLvl];
+            const ilhaTour = [0, 300, 600, 1100][tourLvl];
+            const ilhaFood = [0, 1800, 2300, 3200][foodLvl];
+            const totalIlha = ilhaTransp + ilhaHosp + ilhaTour + ilhaFood;
+
+            // Búzios (por casal - 4 noites saindo de GRU + aéreo extra RJ)
+            const buziosTransp = 3400;
+            const buziosHosp = [0, 2400, 2900, 4200][hospLvl];
+            const buziosTour = [0, 350, 700, 1400][tourLvl];
+            const buziosFood = [0, 2000, 2600, 3800][foodLvl];
+            const totalBuzios = buziosTransp + buziosHosp + buziosTour + buziosFood;
+
+            document.getElementById('ilha-transp').textContent = formatBRL(ilhaTransp);
+            document.getElementById('ilha-hosp').textContent = formatBRL(ilhaHosp);
+            document.getElementById('ilha-tour').textContent = formatBRL(ilhaTour);
+            document.getElementById('ilha-food').textContent = formatBRL(ilhaFood);
+            document.getElementById('total-ilha').textContent = formatBRL(totalIlha);
+            document.getElementById('group-total-ilha').textContent = `Grupo (3 casais): ${formatBRL(totalIlha * 3)}`;
+
+            document.getElementById('buzios-transp').textContent = formatBRL(buziosTransp);
+            document.getElementById('buzios-hosp').textContent = formatBRL(buziosHosp);
+            document.getElementById('buzios-tour').textContent = formatBRL(buziosTour);
+            document.getElementById('buzios-food').textContent = formatBRL(buziosFood);
+            document.getElementById('total-buzios').textContent = formatBRL(totalBuzios);
+            document.getElementById('group-total-buzios').textContent = `Grupo (3 casais): ${formatBRL(totalBuzios * 3)}`;
+
+            const diff = totalBuzios - totalIlha;
+            document.getElementById('cost-diff-badge').textContent = `${formatBRL(diff)} / casal`;
+            document.getElementById('cost-diff-group').textContent = `${formatBRL(diff * 3)} no total dos 3 casais`;
+        }
+
+        // ==========================================
+        // 3. CHECKLIST INTERATIVO & RESUMO WHATSAPP
+        // ==========================================
+        const checklistItems = [
+            { id: 'c1', text: 'Bater o martelo hoje: Aproveitar GRU direto para Ilhabela ou pagar conexão extra para Búzios?' },
+            { id: 'c2', text: 'Reservar Casa/Villa com 3 suítes (05 a 09/02) antes que as melhores opções esgotem' },
+            { id: 'c3', text: 'Se Ilhabela: Alugar 2 carros em GRU (para caber 6 pax + 6 malas com folga na serra)' },
+            { id: 'c4', text: 'Se Ilhabela: Agendar Hora Marcada da balsa (ida 05/02 ~3h15 após pouso em GRU e volta 09/02 manhã)' },
+            { id: 'c5', text: 'Se Búzios: Comprar 6 passagens GRU → RJ/CFB compatíveis com os horários dos voos já emitidos' },
+            { id: 'c6', text: 'Reservar passeio privativo para 6 pax (Jipe 4x4 Castelhanos OU Lancha em Búzios)' },
+            { id: 'c7', text: 'Reservar restaurantes/beach clubs disputados para o sábado e domingo de Carnaval' },
+            { id: 'c8', text: 'Mala: Repelente de Icaridina (obrigatório em Ilhabela), capa de chuva leve e sapatilha aquática' }
+        ];
+
+        let checkedState = JSON.parse(localStorage.getItem('carnaval2027_3casais') || '[]');
+
+        function renderChecklist() {
+            const grid = document.getElementById('checklist-grid');
+            grid.innerHTML = checklistItems.map(item => {
+                const done = checkedState.includes(item.id);
+                return `
+                    <div onclick="toggleCheck('${item.id}')" class="cursor-pointer p-3.5 rounded-2xl border transition-all flex items-start gap-3 ${done ? 'bg-emerald-50/80 border-emerald-200 text-slate-500' : 'bg-white hover:bg-slate-50 border-slate-200 text-navy'}">
+                        <div class="w-5 h-5 rounded-md mt-0.5 flex items-center justify-center shrink-0 border ${done ? 'bg-emerald-600 border-emerald-600 text-white' : 'border-slate-300 bg-white'}">
+                            ${done ? '<i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>' : ''}
+                        </div>
+                        <span class="text-xs sm:text-sm font-medium leading-snug ${done ? 'line-through' : ''}">${item.text}</span>
+                    </div>
+                `;
+            }).join('');
+
+            const pct = Math.round((checkedState.length / checklistItems.length) * 100);
+            document.getElementById('chk-count').textContent = `${checkedState.length} de ${checklistItems.length} concluídos`;
+            document.getElementById('chk-bar').style.width = `${pct}%`;
+            lucide.createIcons();
+        }
+
+        function toggleCheck(id) {
+            if (checkedState.includes(id)) {
+                checkedState = checkedState.filter(i => i !== id);
+            } else {
+                checkedState.push(id);
+            }
+            localStorage.setItem('carnaval2027_3casais', JSON.stringify(checkedState));
+            renderChecklist();
+        }
+
+        function copyWhatsAppSummary() {
+            const totalIlha = document.getElementById('total-ilha').textContent;
+            const totalBuzios = document.getElementById('total-buzios').textContent;
+
+            const summary = `🌴 *DECISÃO CARNAVAL 2027 (05 a 09/02) — SAINDO DE GUARULHOS (GRU)* 🌴
+
+Como já temos passagens emitidas para GRU, vejam o resumo prático para os 3 casais decidirem:
+
+🟢 *OPÇÃO 1: ILHABELA (SP) — Vantagem Logística & Custo*
+• *Deslocamento GRU:* ~205 km direto de carro (2 carros para 6 pax + malas) + Balsa com Hora Marcada (~4h total).
+• *Vibe:* Cachoeiras, trilhas, 4x4 até Castelhanos e jantares/bares na Vila (folia leve).
+• *Custo estimado:* ~${totalIlha} por casal (casa 3 suítes + 2 carros rateados + passeios + comida).
+• *Atenção:* Borrachudos e pancadas de chuva à tarde.
+
+🟠 *OPÇÃO 2: BÚZIOS (RJ) — Mais Agito, Porém Mais Logística*
+• *Deslocamento GRU:* Exige comprar 6 voos extras GRU → RJ/CFB + 175 km na Via Lagos (6h a 8h30 de deslocamento).
+• *Vibe:* Enseadas de água azul, lancha privativa para 6, beach clubs em Geribá e Rua das Pedras agitada.
+• *Custo estimado:* ~${totalBuzios} por casal (~R$ 3.150 mais caro/casal por conta dos voos extras no Carnaval).
+
+Qual vocês preferem fechar esta semana para garantirmos a casa de 3 suítes? 🏡`;
+
+            const temp = document.createElement('textarea');
+            temp.value = summary;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        window.onload = function() {
+            renderGallery('all');
+            selectPriority('logistica');
+            calculateCosts();
+            renderChecklist();
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
